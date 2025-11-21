@@ -1,0 +1,2 @@
+export GEMINI_API_KEY="AIzaSyCaIxWOCEWqu1770d7t7n9NPqLfCEsTX6Y"      # get from https://aistudio.google.com/app/apikey
+export PROTOTYPE_TOKEN="demo-secret"
